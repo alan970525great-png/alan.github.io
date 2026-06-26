@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>林祐綸 | Digital Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand magnetic" href="#home" aria-label="林祐綸">
+      <span class="brand-mark">Y</span>
+      <span data-i18n="brand">林祐綸</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#works" data-i18n="navWorks">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="toolbar">
+      <button class="icon-button magnetic" id="themeToggle" type="button" aria-label="Toggle theme">
+        <span class="sun">☀</span>
+        <span class="moon">●</span>
+      </button>
+      <button class="text-button magnetic" id="langToggle" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">北醫牙醫系學生 / 運動愛好者</p>
+        <h1 class="hero-title reveal">
+          <span data-i18n="heroTitleLine1">林祐綸</span>
+          <span class="gradient-text" data-i18n="heroTitleLine2">在精準與熱血之間，找到自己的節奏。</span>
+        </h1>
+        <p class="hero-intro reveal" data-i18n="heroIntro">
+          目前就讀臺北醫學大學牙醫學系，畢業於臺北市立大同高中。高中時曾參加模擬聯合國社，多益 920 分；也喜歡桌球、籃球與公路車帶來的專注與清醒感。
+        </p>
+        <div class="hero-actions reveal">
+          <a class="primary-button magnetic" href="#contact" data-i18n="heroCta">聯絡我</a>
+          <a class="secondary-button magnetic" href="#works" data-i18n="heroSecondary">看看經歷</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Abstract portrait card">
+        <div class="orbital-card" id="tiltCard">
+          <div class="portrait">
+            <div class="portrait-grid"></div>
+            <div class="hero-doodles" aria-hidden="true">
+              <span class="doodle tooth"></span>
+              <span class="doodle ball"></span>
+              <span class="doodle bike"></span>
+            </div>
+            <div class="avatar-face">
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <div class="status-chip" data-i18n="statusChip">Available for bold ideas</div>
+          <div class="floating-metric metric-one">
+            <strong>3</strong>
+            <span data-i18n="metricOne">運動項目</span>
+          </div>
+          <div class="floating-metric metric-two">
+            <strong>100</strong>
+            <span data-i18n="metricTwo">學習動力</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-section" aria-label="Interests">
+      <div class="marquee-track">
+        <span data-i18n="marquee1">牙醫學系</span>
+        <span data-i18n="marquee2">桌球</span>
+        <span data-i18n="marquee3">籃球</span>
+        <span data-i18n="marquee4">公路車</span>
+        <span data-i18n="marquee5">模擬聯合國</span>
+        <span data-i18n="marquee6">TOEIC 920</span>
+        <span data-i18n="marquee1">牙醫學系</span>
+        <span data-i18n="marquee2">桌球</span>
+        <span data-i18n="marquee3">籃球</span>
+        <span data-i18n="marquee4">公路車</span>
+        <span data-i18n="marquee5">模擬聯合國</span>
+        <span data-i18n="marquee6">TOEIC 920</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-panel reveal">
+          <h3 data-i18n="aboutCardTitle">我如何學習</h3>
+          <p data-i18n="aboutCardBody">
+            我相信牙醫需要穩定的手感、清楚的觀察與長期累積。平常會用課堂筆記、圖像整理與反覆練習，把複雜知識慢慢變成可以真正使用的能力。
+          </p>
+        </article>
+        <article class="glass-panel reveal">
+          <h3 data-i18n="toolCardTitle">興趣與日常</h3>
+          <div class="skill-cloud">
+            <span>牙醫學系</span>
+            <span>大同高中</span>
+            <span>模擬聯合國社</span>
+            <span>TOEIC 920</span>
+            <span>桌球</span>
+            <span>籃球</span>
+            <span>公路車</span>
+          </div>
+        </article>
+        <article class="glass-panel reveal">
+          <h3 data-i18n="funCardTitle">奇怪但有用的能力</h3>
+          <p data-i18n="funCardBody">
+            桌球訓練反應，籃球練習判斷與配合，公路車則讓我在長距離裡整理思緒。運動是我維持專注與能量的方式。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="stat reveal">
+        <strong data-count="3">0</strong>
+        <span data-i18n="statOne">項主要運動</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="920">0</strong>
+        <span data-i18n="statTwo">多益成績</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="1">0</strong>
+        <span data-i18n="statThree">個牙醫目標</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="100">0</strong>
+        <span data-i18n="statFour">公里想騎的路</span>
+      </div>
+    </section>
+
+    <section class="section timeline" id="works">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="worksEyebrow">Milestones</p>
+        <h2 data-i18n="worksTitle">關於我 - 經歷</h2>
+      </div>
+      <div class="timeline-list">
+        <article class="timeline-item reveal">
+          <time>NOW</time>
+          <h3 data-i18n="workOneTitle">臺北醫學大學牙醫學系</h3>
+          <p data-i18n="workOneBody">目前在牙醫學系累積基礎醫學、口腔健康與臨床思維，期待未來成為兼具專業、耐心與溝通能力的牙醫師。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <time>高中</time>
+          <h3 data-i18n="workTwoTitle">臺北市立大同高中畢業 / 模擬聯合國社</h3>
+          <p data-i18n="workTwoBody">高中階段參加模擬聯合國社，練習資料蒐集、英文表達、議題辯論與公開發言，也培養出在壓力下整理觀點的能力。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <time>日常</time>
+          <h3 data-i18n="workThreeTitle">運動讓我保持專注</h3>
+          <p data-i18n="workThreeBody">桌球、籃球與公路車是生活中的三個核心興趣：反應、團隊與耐力，剛好也對應我想成為的自己。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section showcase">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="showcaseEyebrow">Now Playing</p>
+        <h2 data-i18n="showcaseTitle">正在探索的事</h2>
+      </div>
+      <div class="showcase-grid">
+        <article class="project-card reveal">
+          <div class="project-art aurora">
+            <span class="art-icon tooth-illustration" aria-hidden="true"></span>
+          </div>
+          <h3 data-i18n="projectOneTitle">牙醫專業養成</h3>
+          <p data-i18n="projectOneBody">持續累積基礎知識與細緻操作能力，希望把專業變成能讓患者安心的力量。</p>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art spectrum">
+            <span class="art-icon sport-illustration" aria-hidden="true"></span>
+          </div>
+          <h3 data-i18n="projectTwoTitle">運動表現紀錄</h3>
+          <p data-i18n="projectTwoBody">記錄桌球、籃球與公路車訓練，觀察體能、反應與節奏如何慢慢進步。</p>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art prism">
+            <span class="art-icon note-illustration" aria-hidden="true"></span>
+          </div>
+          <h3 data-i18n="projectThreeTitle">個人學習系統</h3>
+          <p data-i18n="projectThreeBody">把課堂內容整理成可複習的筆記與圖像，讓每天的努力變得更有方向。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section lore">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="loreEyebrow">More Stories</p>
+        <h2 data-i18n="loreTitle">一些半真半假的補充設定</h2>
+      </div>
+      <div class="lore-layout">
+        <article class="lore-feature reveal">
+          <span class="lore-number">01</span>
+          <h3 data-i18n="loreOneTitle">白袍還沒穿穩，但筆記已經很會分類</h3>
+          <p data-i18n="loreOneBody">據說祐綸的課本邊緣總會出現不同顏色的符號：紅色代表一定要背，藍色代表還能理解，綠色代表考前看到會救命。</p>
+        </article>
+        <div class="lore-stack">
+          <article class="lore-note reveal">
+            <span class="lore-number">02</span>
+            <h3 data-i18n="loreTwoTitle">球場與會議室都能切換模式</h3>
+            <p data-i18n="loreTwoBody">籃球場上不一定得分最多，但很常提醒防守站位；模擬聯合國會議裡則負責把複雜議題整理成清楚立場，桌球桌前再切回高專注模式。</p>
+          </article>
+          <article class="lore-note reveal">
+            <span class="lore-number">03</span>
+            <h3 data-i18n="loreThreeTitle">假日公路車小隊隊長</h3>
+            <p data-i18n="loreThreeBody">規劃過一條從河濱一路騎到咖啡店的傳說路線，官方難度三顆星，實際難度取決於前一天有沒有熬夜讀書。</p>
+          </article>
+          <article class="lore-note reveal">
+            <span class="lore-number">04</span>
+            <h3 data-i18n="loreFourTitle">未來診間想像</h3>
+            <p data-i18n="loreFourBody">希望以後的診間有明亮的光、好懂的衛教圖卡，還有讓緊張患者能放鬆一點的溝通節奏。</p>
+          </article>
+        </div>
+      </div>
+      <div class="badge-row reveal">
+        <span data-i18n="badgeOne">假想系排讀書會召集人</span>
+        <span data-i18n="badgeTwo">河濱百公里挑戰候補名單</span>
+        <span data-i18n="badgeThree">TOEIC 920 分</span>
+        <span data-i18n="badgeFour">模聯會議發言代表</span>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-panel reveal">
+        <div class="contact-illustration" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+        <h2 data-i18n="contactTitle">歡迎和我聯絡。</h2>
+        <p data-i18n="contactBody">如果你想聊牙醫學習、校園生活、桌球、籃球或公路車，都可以透過以下方式找到我。</p>
+        <a class="email-link magnetic" href="mailto:alan970525great@gmail.com">alan970525great@gmail.com</a>
+        <div class="social-links">
+          <a class="magnetic" href="#" aria-label="Instagram">Instagram</a>
+          <a class="magnetic" href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a class="magnetic" href="#" aria-label="GitHub">GitHub</a>
+          <a class="magnetic" href="#" aria-label="Threads">Threads</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+</html>
